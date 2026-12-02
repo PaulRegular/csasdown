@@ -1,5 +1,9 @@
 # csasdown development version
 
+## csasdown 0.0.0.90025
+
+* Build the package website with read-only repository permissions and grant write access only to publication.
+
 ## csasdown 0.0.0.90024
 
 * Add automatic CSAS figure alt text for numbered figures rendered through
